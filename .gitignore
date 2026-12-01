@@ -6,3 +6,5 @@ out/
 *.tsbuildinfo
 design/*.html
 !design/*.dc.html
+.vercel
+.env*
